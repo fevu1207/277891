@@ -1,0 +1,5 @@
+git clone -b main <repo-url>
+cd <repo-dir>
+npm install
+cp .env.example .env.local
+npm run dev
